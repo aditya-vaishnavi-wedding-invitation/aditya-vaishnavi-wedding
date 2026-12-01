@@ -3046,3 +3046,6 @@ html.intro-lock .page-names * { animation-play-state: paused !important; }
 html { background-color: #151a30; }          /* no white flash on overscroll / browser bars */
 .gate { cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .gate-names { font-size: clamp(2.2rem, 9vw, 3.4rem); }
+
+/* Block long-press save menu and dragging on images (mobile + desktop) */
+img, svg { -webkit-touch-callout: none; -webkit-user-drag: none; user-select: none; }

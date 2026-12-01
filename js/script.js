@@ -454,3 +454,7 @@ document.querySelectorAll(".page").forEach(page => pageObserver.observe(page));
     for (let i = 0; i < 7; i++) spark(e.clientX, e.clientY, 120);
   });
 })();
+
+/* ---------- Disable right-click / long-press menu & image dragging ---------- */
+document.addEventListener("contextmenu", event => event.preventDefault());
+document.addEventListener("dragstart", event => { if (event.target.tagName === "IMG") event.preventDefault(); });

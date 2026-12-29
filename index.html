@@ -4,525 +4,551 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#1b2038">
-  <meta name="description" content="With love and blessings, we invite you to celebrate the wedding of Aditya and Vaishnavi. Join us for our special day on 28 December 2026.">
-  <meta property="og:title" content="Aditya &amp; Vaishnavi | Wedding Invitation">
-  <meta property="og:description" content="Together with our families, we invite you to celebrate our wedding.">
+  <meta name="description" content="With heartfelt gratitude, Aditya and Vaishnavi thank everyone who celebrated their wedding on 28 December 2026 at Tirthpuri.">
+  <meta property="og:title" content="Aditya ❤️ Vaishnavi | With Heartfelt Gratitude">
+  <meta property="og:description" content="Thank you to everyone who made our wedding on 28 December 2026 unforgettable.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://adityavaishnavi.runs-at.dev/">
-  <title>Aditya ❤️ Vaishnavi | Wedding Invitation</title>
+  <title>Aditya ❤️ Vaishnavi | Thank You</title>
+  <script>document.documentElement.dataset.theme = "dark";</script>
+  <link rel="stylesheet" href="css/style.css?v=3">
+  <style>
+    :root {
+      --bg-deep: #0b0f22;
+      --bg-mid: #1c244b;
+      --gold-bright: #f7df9c;
+      --gold-mid: #cfa049;
+      --rose-accent: #d84b6a;
+      --cream: #fbf6ea;
+      --cream-muted: rgba(251, 246, 234, 0.78);
+      -webkit-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg-deep);
+      color: var(--cream);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .gratitude-wrap {
+      position: relative;
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: 36px 18px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 50% 12%, rgba(247, 223, 156, 0.16), transparent 45%),
+        radial-gradient(circle at 18% 82%, rgba(216, 75, 106, 0.14), transparent 42%),
+        linear-gradient(165deg, var(--bg-mid) 0%, #121731 52%, var(--bg-deep) 100%);
+    }
+
+    .gratitude-wrap::before {
+      content: "";
+      position: absolute;
+      inset: 18px;
+      border: 1px solid rgba(247, 223, 156, 0.22);
+      border-radius: 26px;
+      pointer-events: none;
+    }
+
+    .gratitude-card {
+      position: relative;
+      z-index: 1;
+      max-width: 700px;
+      width: 100%;
+      padding: 46px 34px;
+      border-radius: 24px;
+      text-align: center;
+      background: linear-gradient(180deg, rgba(22, 28, 58, 0.92), rgba(13, 17, 37, 0.95));
+      border: 1.5px solid rgba(247, 223, 156, 0.45);
+      box-shadow:
+        0 28px 70px rgba(0, 0, 0, 0.55),
+        inset 0 0 0 1px rgba(207, 160, 73, 0.18);
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      gap: 6px;
+      padding: 4px;
+      margin-bottom: 18px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(247, 223, 156, 0.28);
+    }
+
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--cream-muted);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: linear-gradient(135deg, #f3d485, #b9832c);
+      color: #15192f;
+      font-weight: 700;
+    }
+
+    .gratitude-blessing {
+      margin: 0 0 8px;
+      letter-spacing: 0.12em;
+      color: var(--gold-bright);
+      font-size: 1rem;
+    }
+
+    .gratitude-motifs {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      font-size: 1.4rem;
+      margin-bottom: 14px;
+      filter: drop-shadow(0 0 10px rgba(247, 223, 156, 0.28));
+    }
+
+    .gratitude-kicker {
+      margin: 0 0 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      font-size: 0.78rem;
+      color: #e8c77b;
+    }
+
+    .gratitude-title {
+      margin: 0 0 18px;
+      font-size: clamp(1.9rem, 4.8vw, 2.9rem);
+      line-height: 1.2;
+      font-weight: 600;
+      color: #fffaf0;
+    }
+
+    .gratitude-copy {
+      margin: 0 auto 16px;
+      max-width: 58ch;
+      line-height: 1.8;
+      font-size: 1.04rem;
+      color: rgba(251, 246, 234, 0.92);
+    }
+
+    .gratitude-highlights {
+      display: grid;
+      gap: 14px;
+      margin: 26px 0;
+      text-align: left;
+    }
+
+    .highlight-box {
+      padding: 18px 20px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, rgba(255, 250, 240, 0.06), rgba(216, 75, 106, 0.06));
+      border: 1px solid rgba(247, 223, 156, 0.25);
+    }
+
+    .highlight-box h2 {
+      margin: 0 0 6px;
+      font-size: 1.02rem;
+      color: var(--gold-bright);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .highlight-box p {
+      margin: 0;
+      line-height: 1.7;
+      font-size: 0.97rem;
+      color: var(--cream);
+    }
+
+    .gratitude-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 26px 0 14px;
+      color: var(--gold-mid);
+    }
+
+    .gratitude-divider span {
+      height: 1px;
+      width: 72px;
+      background: linear-gradient(90deg, transparent, rgba(247, 223, 156, 0.65), transparent);
+    }
+
+    .gratitude-signoff {
+      margin: 6px 0 6px;
+      font-size: 1.55rem;
+      color: var(--gold-bright);
+    }
+
+    .gratitude-meta {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--cream-muted);
+    }
+
+    [hidden] { display: none !important; }
+
+    @media (max-width: 520px) {
+      .gratitude-card { padding: 34px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="gratitude-wrap">
+    <section class="gratitude-card" aria-labelledby="gratitudeHeading">
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button class="lang-btn active" type="button" data-lang="en">EN</button>
+        <button class="lang-btn" type="button" data-lang="mr">मराठी</button>
+      </div>
+
+      <p class="gratitude-blessing">॥ श्री गणेशाय नमः ॥ 🙏</p>
+      <div class="gratitude-motifs" aria-hidden="true">
+        <span>🪷</span><span>✨</span><span>💍</span><span>✨</span><span>🪷</span>
+      </div>
+
+      <!-- English View -->
+      <div id="view-en">
+        <p class="gratitude-kicker">With Endless Love &amp; Gratitude 💖</p>
+        <h1 class="gratitude-title" id="gratitudeHeading">Thank You for Making Our Day Unforgettable ✨</h1>
+
+        <p class="gratitude-copy">
+          Our wedding celebration on <strong>28 December 2026</strong> has now come to a close 🥂,
+          and if you are still opening this link, thank you for carrying a piece of our joy forward 🌸.
+        </p>
+
+        <div class="gratitude-highlights">
+          <div class="highlight-box">
+            <h2>🏡 To Everyone Who Made It to Tirthpuri</h2>
+            <p>
+              A huge, heartfelt thank you for traveling, blessing us, and standing beside us at
+              <strong>Shivtirth Mangal Karyalaya Va Lawns</strong>. Both of us were super happy to have you
+              there—without your presence, this would not have been such a great experience! 🥰🎉
+            </p>
+          </div>
+          <div class="highlight-box">
+            <h2>🙌 To Everyone Behind the Scenes</h2>
+            <p>
+              Deepest thanks to our families, elders, friends, hosts, planners, and every single hand that
+              worked tirelessly to make this celebration such a joyful success 💐🪔.
+            </p>
+          </div>
+        </div>
+
+        <p class="gratitude-copy">
+          Your warmth, time, and blessings remain the greatest gift we could ever ask for ❤️.
+        </p>
+
+        <div class="gratitude-divider" aria-hidden="true"><span></span>✦<span></span></div>
+        <p class="gratitude-signoff">Aditya ❤️ Vaishnavi</p>
+        <p class="gratitude-meta">28 December 2026 • Tirthpuri, Maharashtra 🇮🇳</p>
+      </div>
+
+      <!-- Marathi View -->
+      <div id="view-mr" hidden>
+        <p class="gratitude-kicker">अपरंपार प्रेम आणि कृतज्ञता 💖</p>
+        <h1 class="gratitude-title">आमचा दिवस अविस्मरणीय केल्याबद्दल मनःपूर्वक आभार ✨</h1>
+
+        <p class="gratitude-copy">
+          <strong>२८ डिसेंबर २०२६</strong> रोजी पार पडलेला आमचा विवाह सोहळा आता गोड आठवणींत
+          साठवला गेला आहे 🥂. आजही ही लिंक उघडणाऱ्या सर्वांचे मनापासून स्वागत आणि आभार 🌸.
+        </p>
+
+        <div class="gratitude-highlights">
+          <div class="highlight-box">
+            <h2>🏡 तीर्थपुरी येथे आवर्जून उपस्थित राहिलेल्या सर्वांसाठी</h2>
+            <p>
+              <strong>शिवतीर्थ मंगल कार्यालय व लॉन्स</strong> येथे येऊन आम्हाला आशीर्वाद दिल्याबद्दल खूप खूप
+              धन्यवाद! तुमच्याशिवाय हा अनुभव इतका सुंदर आणि खास होऊच शकला नसता 🥰🎉.
+            </p>
+          </div>
+          <div class="highlight-box">
+            <h2>🙌 पडद्यामागून साथ देणाऱ्या सर्वांसाठी</h2>
+            <p>
+              हा सोहळा यशस्वी करण्यासाठी अथक परिश्रम घेतलेले दोन्ही परिवार, ज्येष्ठ, मित्रपरिवार आणि
+              सर्व मान्यवरांचे मनापासून आभार 💐🪔.
+            </p>
+          </div>
+        </div>
+
+        <p class="gratitude-copy">
+          तुमचे प्रेम, वेळ आणि आशीर्वाद हीच आमच्यासाठी सर्वात मोठी भेट आहे ❤️.
+        </p>
+
+        <div class="gratitude-divider" aria-hidden="true"><span></span>✦<span></span></div>
+        <p class="gratitude-signoff">आदित्य ❤️ वैष्णवी</p>
+        <p class="gratitude-meta">२८ डिसेंबर २०२६ • तीर्थपुरी, महाराष्ट्र 🇮🇳</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const buttons = document.querySelectorAll('.lang-btn');
+    const viewEn = document.getElementById('view-en');
+    const viewMr = document.getElementById('view-mr');
+    document.addEventListener('contextmenu', (e) => e.preventDefault(), { passive: false });
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        buttons.forEach((b) => b.classList.toggle('active', b === btn));
+        viewEn.hidden = lang !== 'en';
+        viewMr.hidden = lang !== 'mr';
+        document.documentElement.lang = lang;
+      });
+    });
+  </script>
+
+  <!--
+  ORIGINAL WEDDING INVITATION CODE (COMMENTED OUT AFTER EVENT)
+
   <script>document.documentElement.dataset.theme = "dark";
   document.documentElement.classList.add("intro-lock");</script>
   <noscript><style>.gate{display:none}html.intro-lock,html.intro-lock body{overflow:auto;height:auto}</style></noscript>
   <link rel="stylesheet" href="css/style.css?v=3">
-</head>
-<body>
-<!-- Opening gate: seal + doors that swing open -->
-<div class="gate" id="gate" role="dialog" aria-modal="true" aria-label="Wedding invitation">
-  <div class="gate-center">
-    <p class="gate-names">Aditya &amp; Vaishnavi</p>
-    <p class="gate-sub">॥ श्री गणेशाय नमः ॥</p>
-    <button class="gate-btn" id="openGate" type="button">Open the invitation<small>आमंत्रण उघडा</small></button>
+
+  <div class="gate" id="gate" role="dialog" aria-modal="true" aria-label="Wedding invitation">
+    <div class="gate-center">
+      <p class="gate-names">Aditya &amp; Vaishnavi</p>
+      <p class="gate-sub">॥ श्री गणेशाय नमः ॥</p>
+      <button class="gate-btn" id="openGate" type="button">Open the invitation<small>आमंत्रण उघडा</small></button>
+    </div>
   </div>
-</div>
-<canvas id="petals" aria-hidden="true"></canvas>
-<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
-<main class="invitation">
+  <canvas id="petals" aria-hidden="true"></canvas>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <main class="invitation">
 
-  <!-- =========================================================
-       STEP 1 — NAMES
-       ========================================================= -->
-  <section class="page page-names" id="pageNames" aria-hidden="false">
-    <div class="names-rose-frame" aria-hidden="true">
-    </div>
-    <div class="language-switch">
-      <button class="language active" data-lang="en">EN</button>
-      <button class="language" data-lang="mr">मराठी</button>
-    </div>
-
-    <div class="names-content">
-      <div class="floral-line" aria-hidden="true">
-        <span>✦</span><span>❈</span><span>✦</span>
+    STEP 1 — NAMES
+    <section class="page page-names" id="pageNames" aria-hidden="false">
+      <div class="names-rose-frame" aria-hidden="true"></div>
+      <div class="language-switch">
+        <button class="language active" data-lang="en">EN</button>
+        <button class="language" data-lang="mr">मराठी</button>
       </div>
-      <div class="ganesh-invocation">
-        <p class="ganesh-title" data-i18n="ganeshBlessing">॥ Shree Ganeshay Namah ॥</p>
-        <div class="ganesh-motifs" aria-hidden="true">
-          <img class="ganesh-lotus" src="images/lotus-card.png" alt="">
-          <img class="ganesh-symbol" src="images/ganesha-card.png" alt="">
-          <img class="ganesh-lotus" src="images/lotus-card.png" alt="">
+
+      <div class="names-content">
+        <div class="floral-line" aria-hidden="true">
+          <span>✦</span><span>❈</span><span>✦</span>
+        </div>
+        <div class="ganesh-invocation">
+          <p class="ganesh-title" data-i18n="ganeshBlessing">॥ Shree Ganeshay Namah ॥</p>
+          <div class="ganesh-motifs" aria-hidden="true">
+            <img class="ganesh-lotus" src="images/lotus-card.png" alt="">
+            <img class="ganesh-symbol" src="images/ganesha-card.png" alt="">
+            <img class="ganesh-lotus" src="images/lotus-card.png" alt="">
+          </div>
+        </div>
+
+        <p class="eyebrow" data-i18n="eyebrow">
+          YOU ARE CORDIALLY INVITED TO<br>
+          CELEBRATE THE WEDDING OF
+        </p>
+
+        <h1 class="couple-names">
+          <span data-i18n="groomName">Aditya</span>
+          <em class="designation" data-i18n="groomDesignation">( Btech Computer Engineer )</em>
+          <small>&amp;</small>
+          <span data-i18n="brideName">Vaishnavi</span>
+          <em class="designation" data-i18n="brideDesignation">( Btech Civil Engineer )</em>
+        </h1>
+
+        <p class="wedding-date" data-i18n="date">28 DECEMBER 2026</p>
+        <p class="event-time" style="margin-bottom: 20px;" data-i18n="eventTime">Monday, 7:19 PM</p>
+
+        <div class="countdown" id="weddingCountdown" role="timer"
+             aria-label="Time until the wedding" data-i18n-aria="countdownLabel">
+          <div class="countdown-unit">
+            <span class="countdown-value" id="countdownDays">00</span>
+            <span class="countdown-label" data-i18n="countdownDays">Days</span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-value" id="countdownHours">00</span>
+            <span class="countdown-label" data-i18n="countdownHours">Hours</span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-value" id="countdownMinutes">00</span>
+            <span class="countdown-label" data-i18n="countdownMinutes">Mins</span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-value" id="countdownSeconds">00</span>
+            <span class="countdown-label" data-i18n="countdownSeconds">Secs</span>
+          </div>
+        </div>
+
+        <p class="intro" data-i18n="intro">
+          WE WOULD LIKE TO INVITE YOU TO<br>
+          CELEBRATE WITH US ON THE MOST<br>
+          SPECIAL DAY OF OUR LIVES.
+        </p>
+
+        <a class="rsvp-button"
+           href="https://wa.me/917447231899?text=Hi%20Aditya%20%21%20Marking%20my%20calendar%20in%20bold%20for%2028th%20Dec%202026%20%E2%80%94%20will%20definitely%20be%20there%20to%20celebrate%20your%20big%20day%21"
+           target="_blank" rel="noopener noreferrer" data-i18n="rsvpButton">RSVP ON WHATSAPP</a>
+
+        <a class="download-card-button"
+           href="downloads/Wedding_card_Aditya_Vaishnavi.pdf"
+           download="Wedding_card_Aditya_Vaishnavi.pdf"
+           data-i18n="downloadWeddingCard">DOWNLOAD INVITATION PDF</a>
+
+        <div class="scroll-cue">
+          <span data-i18n="scroll">SCROLL</span>
+          <b>↓</b>
         </div>
       </div>
+    </section>
 
+    STEP 3 — COUPLE / WELCOME
+    <section class="page page-welcome" id="pageWelcome" aria-hidden="true">
+      <div class="celebration-confetti" aria-hidden="true">
+        <span class="confetti-piece"></span><span class="confetti-piece"></span>
+        <span class="confetti-piece"></span><span class="confetti-piece"></span>
+        <span class="confetti-piece"></span><span class="confetti-piece"></span>
+      </div>
+      <div class="page-heart-pattern" aria-hidden="true">
+        <span>♡</span><span>♡</span><span>♥</span><span>♡</span>
+      </div>
+      <img class="kolam-decoration kolam-welcome" src="images/kolam-card.png" alt="" aria-hidden="true">
+      <div class="language-switch language-dark">
+        <button class="language active" data-lang="en">EN</button>
+        <button class="language" data-lang="mr">मराठी</button>
+      </div>
 
+      <div class="welcome-decoration top" aria-hidden="true">
+        <span>❈</span><span>❀</span><span>❈</span>
+      </div>
 
-      <p class="eyebrow" data-i18n="eyebrow">
-        YOU ARE CORDIALLY INVITED TO<br>
-        CELEBRATE THE WEDDING OF
-      </p>
+      <div class="welcome-inner">
+        <p class="welcome-kicker" data-i18n="welcomeKicker">A CELEBRATION OF LOVE</p>
+        <p class="welcome-title" data-i18n="welcomeTitle">
+          A day of joy.<br>Forever begins.
+        </p>
 
-      <h1 class="couple-names">
-        <span data-i18n="groomName">Aditya</span>
-        <em class="designation" data-i18n="groomDesignation">( Btech Computer Engineer )</em>
-        <small>&amp;</small>
-        <span data-i18n="brideName">Vaishnavi</span>
-        <em class="designation" data-i18n="brideDesignation">( Btech Civil Engineer )</em>
-      </h1>
+        <p class="welcome-copy" data-i18n="welcomeCopy">
+          Join us for a day filled with joy, family, and the beginning of our forever.
+        </p>
 
-      <p class="wedding-date" data-i18n="date">28 DECEMBER 2026</p>
-      <p class="event-time" style="margin-bottom: 20px;" data-i18n="eventTime">Monday, 7:19 PM</p>
+        <figure class="couple-art-frame">
+          <img src="images/couple-portrait.jpg"
+               alt="Aditya and Vaishnavi seated together during a wedding ceremony"
+               class="couple-art-image">
+          <svg class="couple-gold-frame" viewBox="0 0 430 491" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="coupleFrameGold" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#f8e3a2"/>
+                <stop offset=".48" stop-color="#b77b22"/>
+                <stop offset="1" stop-color="#f0d48a"/>
+              </linearGradient>
+              <g id="coupleFrameOrnament" fill="none" stroke="url(#coupleFrameGold)" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 142V12h166M30 142V30h148"/>
+                <path d="M12 54c32 0 19-38 49-38 20 0 25 24 8 33-14 8-29-4-20-15 6-7 16-3 13 3"/>
+                <path d="M33 31c24 5 26 28 12 38-10 7-22 1-19-9 2-6 10-7 13-2"/>
+                <path d="M83 13c-3 28 23 37 37 22 11-11 3-27-9-23-8 3-8 14-1 16"/>
+                <path d="M102 31c28-4 36 22 21 36-12 11-28 2-23-10 3-7 13-8 16-1"/>
+                <path d="M121 13c0 20 16 24 27 15 9-7 5-18-3-16-5 1-6 7-2 9"/>
+                <path d="M150 31c-4 19 10 27 21 20 9-6 6-16-2-15-5 1-6 6-2 8"/>
+                <path d="M13 82c19-8 28 7 20 18-6 8-17 4-14-3 2-4 7-4 9-1"/>
+                <path d="M50 14c5 17 20 18 27 9 5-7 0-14-6-10"/>
+                <path d="M16 62c10 0 13 7 8 12-4 4-10 2-8-2"/>
+                <path d="M173 14c-7 16-2 27 10 27 9 0 12-10 5-14-5-3-10 1-8 5"/>
+                <path d="M12 111c16-16 31-11 31 1 0 10-13 13-16 5-2-5 3-9 7-6"/>
+                <path d="M46 15c-5 12-14 17-22 12-6-4-4-12 2-11"/>
+                <path d="M61 39c-9 0-15 6-13 13 2 6 9 6 11 1"/>
+                <path d="M109 51c-10-3-17 2-16 9 1 7 9 8 12 2"/>
+                <path d="M143 55c-8-2-13 3-11 9 2 5 8 5 10 0"/>
+                <path d="M18 127c13-8 22-4 20 5-1 7-10 8-12 2"/>
+                <path d="M73 28c-5 8-3 15 3 16 6 1 9-5 5-9"/>
+              </g>
+            </defs>
+            <rect x="6" y="6" width="418" height="479" fill="none" stroke="url(#coupleFrameGold)" stroke-width="1.5"/>
+            <rect x="12" y="12" width="406" height="467" fill="none" stroke="url(#coupleFrameGold)" stroke-opacity=".55" stroke-width=".7"/>
+            <rect x="39" y="33" width="352" height="425" fill="none" stroke="url(#coupleFrameGold)" stroke-width="1.5"/>
+            <use href="#coupleFrameOrnament" transform="translate(3 3) scale(.22)" stroke-width="2"/>
+            <use href="#coupleFrameOrnament" transform="translate(427 3) scale(-.22 .22)" stroke-width="2"/>
+            <use href="#coupleFrameOrnament" transform="translate(3 488) scale(.22 -.22)" stroke-width="2"/>
+            <use href="#coupleFrameOrnament" transform="translate(427 488) scale(-.22 -.22)" stroke-width="2"/>
+            <path d="M12 175v-18m0 282v-18m406-246v-18m0 282v-18" fill="none" stroke="url(#coupleFrameGold)" stroke-width="1.5"/>
+            <path d="M184 12h62M184 479h62" fill="none" stroke="url(#coupleFrameGold)" stroke-width="1"/>
+          </svg>
+        </figure>
+      </div>
 
-      <div class="countdown" id="weddingCountdown" role="timer"
-           aria-label="Time until the wedding" data-i18n-aria="countdownLabel">
-        <div class="countdown-unit">
-          <span class="countdown-value" id="countdownDays">00</span>
-          <span class="countdown-label" data-i18n="countdownDays">Days</span>
+      <div class="welcome-decoration bottom" aria-hidden="true">✿</div>
+    </section>
+
+    STEP 4A — LOCATION
+    <section class="page page-location" id="pageLocation" aria-hidden="true">
+      <div class="celebration-confetti" aria-hidden="true">
+        <span class="confetti-piece"></span><span class="confetti-piece"></span>
+        <span class="confetti-piece"></span><span class="confetti-piece"></span>
+        <span class="confetti-piece"></span><span class="confetti-piece"></span>
+      </div>
+      <div class="page-heart-pattern" aria-hidden="true">
+        <span>♡</span><span>♡</span><span>♥</span><span>♡</span>
+      </div>
+      <div class="language-switch">
+        <button class="language active" data-lang="en">EN</button>
+        <button class="language" data-lang="mr">मराठी</button>
+      </div>
+
+      <div class="location-inner">
+        <div class="section-floral" aria-hidden="true">
+          <span>❈</span><span>✿</span><span>❈</span>
         </div>
-        <div class="countdown-unit">
-          <span class="countdown-value" id="countdownHours">00</span>
-          <span class="countdown-label" data-i18n="countdownHours">Hours</span>
-        </div>
-        <div class="countdown-unit">
-          <span class="countdown-value" id="countdownMinutes">00</span>
-          <span class="countdown-label" data-i18n="countdownMinutes">Mins</span>
-        </div>
-        <div class="countdown-unit">
-          <span class="countdown-value" id="countdownSeconds">00</span>
-          <span class="countdown-label" data-i18n="countdownSeconds">Secs</span>
-        </div>
-      </div>
 
-      <p class="intro" data-i18n="intro">
-        WE WOULD LIKE TO INVITE YOU TO<br>
-        CELEBRATE WITH US ON THE MOST<br>
-        SPECIAL DAY OF OUR LIVES.
-      </p>
+        <p class="section-kicker" data-i18n="locationKicker">THE CELEBRATION</p>
+        <h2 class="section-title" data-i18n="locationTitle">Wedding Location</h2>
 
-      <a class="rsvp-button"
-         href="https://wa.me/917447231899?text=Hi%20Aditya%20%21%20Marking%20my%20calendar%20in%20bold%20for%2028th%20Dec%202026%20%E2%80%94%20will%20definitely%20be%20there%20to%20celebrate%20your%20big%20day%21"
-         target="_blank" rel="noopener noreferrer" data-i18n="rsvpButton">RSVP ON WHATSAPP</a>
-
-      <a class="download-card-button"
-         href="downloads/Wedding_card_Aditya_Vaishnavi.pdf"
-         download="Wedding_card_Aditya_Vaishnavi.pdf"
-         data-i18n="downloadWeddingCard">DOWNLOAD INVITATION PDF</a>
-
-      <div class="scroll-cue">
-        <span data-i18n="scroll">SCROLL</span>
-        <b>↓</b>
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================================
-       STEP 3 — COUPLE / WELCOME
-       ========================================================= -->
-  <section class="page page-welcome" id="pageWelcome" aria-hidden="true">
-    <div class="celebration-confetti" aria-hidden="true">
-      <span class="confetti-piece"></span><span class="confetti-piece"></span>
-      <span class="confetti-piece"></span><span class="confetti-piece"></span>
-      <span class="confetti-piece"></span><span class="confetti-piece"></span>
-    </div>
-    <div class="page-heart-pattern" aria-hidden="true">
-      <span>♡</span><span>♡</span><span>♥</span><span>♡</span>
-    </div>
-    <img class="kolam-decoration kolam-welcome" src="images/kolam-card.png" alt="" aria-hidden="true">
-    <div class="language-switch language-dark">
-      <button class="language active" data-lang="en">EN</button>
-      <button class="language" data-lang="mr">मराठी</button>
-    </div>
-
-    <div class="welcome-decoration top" aria-hidden="true">
-      <span>❈</span><span>❀</span><span>❈</span>
-    </div>
-
-    <div class="welcome-inner">
-      <p class="welcome-kicker" data-i18n="welcomeKicker">A CELEBRATION OF LOVE</p>
-      <p class="welcome-title" data-i18n="welcomeTitle">
-        A day of joy.<br>Forever begins.
-      </p>
-
-      <p class="welcome-copy" data-i18n="welcomeCopy">
-        Join us for a day filled with joy, family, and the beginning of our forever.
-      </p>
-
-      <figure class="couple-art-frame">
-        <img src="images/couple-portrait.jpg"
-             alt="Aditya and Vaishnavi seated together during a wedding ceremony"
-             class="couple-art-image">
-        <svg class="couple-gold-frame" viewBox="0 0 430 491" preserveAspectRatio="none" aria-hidden="true">
-          <defs>
-            <linearGradient id="coupleFrameGold" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#f8e3a2"/>
-              <stop offset=".48" stop-color="#b77b22"/>
-              <stop offset="1" stop-color="#f0d48a"/>
-            </linearGradient>
-            <g id="coupleFrameOrnament" fill="none" stroke="url(#coupleFrameGold)" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 142V12h166M30 142V30h148"/>
-              <path d="M12 54c32 0 19-38 49-38 20 0 25 24 8 33-14 8-29-4-20-15 6-7 16-3 13 3"/>
-              <path d="M33 31c24 5 26 28 12 38-10 7-22 1-19-9 2-6 10-7 13-2"/>
-              <path d="M83 13c-3 28 23 37 37 22 11-11 3-27-9-23-8 3-8 14-1 16"/>
-              <path d="M102 31c28-4 36 22 21 36-12 11-28 2-23-10 3-7 13-8 16-1"/>
-              <path d="M121 13c0 20 16 24 27 15 9-7 5-18-3-16-5 1-6 7-2 9"/>
-              <path d="M150 31c-4 19 10 27 21 20 9-6 6-16-2-15-5 1-6 6-2 8"/>
-              <path d="M13 82c19-8 28 7 20 18-6 8-17 4-14-3 2-4 7-4 9-1"/>
-              <path d="M50 14c5 17 20 18 27 9 5-7 0-14-6-10"/>
-              <path d="M16 62c10 0 13 7 8 12-4 4-10 2-8-2"/>
-              <path d="M173 14c-7 16-2 27 10 27 9 0 12-10 5-14-5-3-10 1-8 5"/>
-              <path d="M12 111c16-16 31-11 31 1 0 10-13 13-16 5-2-5 3-9 7-6"/>
-              <path d="M46 15c-5 12-14 17-22 12-6-4-4-12 2-11"/>
-              <path d="M61 39c-9 0-15 6-13 13 2 6 9 6 11 1"/>
-              <path d="M109 51c-10-3-17 2-16 9 1 7 9 8 12 2"/>
-              <path d="M143 55c-8-2-13 3-11 9 2 5 8 5 10 0"/>
-              <path d="M18 127c13-8 22-4 20 5-1 7-10 8-12 2"/>
-              <path d="M73 28c-5 8-3 15 3 16 6 1 9-5 5-9"/>
-            </g>
-          </defs>
-          <rect x="6" y="6" width="418" height="479" fill="none" stroke="url(#coupleFrameGold)" stroke-width="1.5"/>
-          <rect x="12" y="12" width="406" height="467" fill="none" stroke="url(#coupleFrameGold)" stroke-opacity=".55" stroke-width=".7"/>
-          <rect x="39" y="33" width="352" height="425" fill="none" stroke="url(#coupleFrameGold)" stroke-width="1.5"/>
-          <use href="#coupleFrameOrnament" transform="translate(3 3) scale(.22)" stroke-width="2"/>
-          <use href="#coupleFrameOrnament" transform="translate(427 3) scale(-.22 .22)" stroke-width="2"/>
-          <use href="#coupleFrameOrnament" transform="translate(3 488) scale(.22 -.22)" stroke-width="2"/>
-          <use href="#coupleFrameOrnament" transform="translate(427 488) scale(-.22 -.22)" stroke-width="2"/>
-          <path d="M12 175v-18m0 282v-18m406-246v-18m0 282v-18" fill="none" stroke="url(#coupleFrameGold)" stroke-width="1.5"/>
-          <path d="M184 12h62M184 479h62" fill="none" stroke="url(#coupleFrameGold)" stroke-width="1"/>
-        </svg>
-      </figure>
-    </div>
-
-    <div class="welcome-decoration bottom" aria-hidden="true">✿</div>
-  </section>
-
-  <!-- =========================================================
-       STEP 4A — LOCATION
-       ========================================================= -->
-  <section class="page page-location" id="pageLocation" aria-hidden="true">
-    <div class="celebration-confetti" aria-hidden="true">
-      <span class="confetti-piece"></span><span class="confetti-piece"></span>
-      <span class="confetti-piece"></span><span class="confetti-piece"></span>
-      <span class="confetti-piece"></span><span class="confetti-piece"></span>
-    </div>
-    <div class="page-heart-pattern" aria-hidden="true">
-      <span>♡</span><span>♡</span><span>♥</span><span>♡</span>
-    </div>
-    <div class="language-switch">
-      <button class="language active" data-lang="en">EN</button>
-      <button class="language" data-lang="mr">मराठी</button>
-    </div>
-
-    <div class="location-inner">
-      <div class="section-floral" aria-hidden="true">
-        <span>❈</span><span>✿</span><span>❈</span>
-      </div>
-
-      <p class="section-kicker" data-i18n="locationKicker">THE CELEBRATION</p>
-      <h2 class="section-title" data-i18n="locationTitle">Wedding Location</h2>
-
-      <figure class="location-illustration" role="img"
-              aria-label="Bride and groom standing together under a marigold-decorated wedding mandap at night, with glowing diyas and a rangoli">
-        <svg viewBox="0 0 920 832" aria-hidden="true" focusable="false">
-          <defs>
-            <linearGradient id="locSky" x2="0" y2="1">
-              <stop stop-color="#12172e"/><stop offset=".55" stop-color="#27316a"/><stop offset="1" stop-color="#4a3a6b"/>
-            </linearGradient>
-            <radialGradient id="locGlow" cx=".5" cy=".5" r=".5">
-              <stop stop-color="#f6d98a" stop-opacity=".5"/><stop offset="1" stop-color="#f6d98a" stop-opacity="0"/>
-            </radialGradient>
-            <linearGradient id="locLawn" x2="0" y2="1">
-              <stop stop-color="#1c2b45"/><stop offset="1" stop-color="#0d1124"/>
-            </linearGradient>
-            <linearGradient id="locGold" x2="1">
-              <stop stop-color="#8d6739"/><stop offset=".5" stop-color="#f0d48a"/><stop offset="1" stop-color="#8d6739"/>
-            </linearGradient>
-            <linearGradient id="locCanopy" x2="0" y2="1">
-              <stop stop-color="#9a2740"/><stop offset="1" stop-color="#5b1427"/>
-            </linearGradient>
-            <linearGradient id="locSaree" x2="0" y2="1">
-              <stop stop-color="#cf3a55"/><stop offset="1" stop-color="#7d1730"/>
-            </linearGradient>
-            <linearGradient id="locSherwani" x2="1">
-              <stop stop-color="#e3d4bb"/><stop offset=".5" stop-color="#fbf3e6"/><stop offset="1" stop-color="#d9c8ad"/>
-            </linearGradient>
-            <linearGradient id="locCarpet" x2="0" y2="1">
-              <stop stop-color="#8b2238"/><stop offset="1" stop-color="#4a0f22"/>
-            </linearGradient>
-            <filter id="locBlur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
-
-            <path id="locRidge" d="M0 540Q120 470 260 525T520 520T780 510T920 498"/>
-            <path id="locBeamLights" d="M150 205H770"/>
-            <path id="locArcs" d="M150 238q62 62 124 0q62 62 124 0q62 62 124 0q62 62 124 0q62 62 124 0"/>
-            <path id="locPillarWrap" d="M190 254q20 40 0 80q-20 40 0 80q20 40 0 80q-20 40 0 80q20 40 0 80"/>
-            <path id="locDiamond" d="M0-8 8 0 0 8-8 0z"/>
-            <g id="locDiya">
-              <circle cy="-12" r="17" fill="#ffd86b" opacity=".5" filter="url(#locBlur)"/>
-              <path d="M-15 0Q0 17 15 0Z" fill="#c98a2e"/>
-              <path d="M-15 0H15" stroke="#f0d48a" stroke-width="2"/>
-              <path d="M0-3Q-8-14 0-26Q8-14 0-3Z" fill="#ffd86b"/>
-            </g>
-          </defs>
-
-          <!-- night sky -->
-          <path fill="url(#locSky)" d="M0 0h920v832H0z"/>
-          <g fill="#f6e3a8">
-            <circle cx="70" cy="70" r="2.5"/><circle cx="140" cy="120" r="2"/><circle cx="220" cy="55" r="3"/>
-            <circle cx="300" cy="95" r="2"/><circle cx="380" cy="45" r="2.5"/><circle cx="540" cy="60" r="2"/>
-            <circle cx="610" cy="110" r="2.5"/><circle cx="690" cy="52" r="2"/><circle cx="850" cy="170" r="2.5"/>
-            <circle cx="60" cy="230" r="2"/><circle cx="870" cy="300" r="2"/><circle cx="95" cy="340" r="2.5"/>
-          </g>
-
-          <!-- distant hills with fairy lights, lawn -->
-          <path fill="#151c3a" d="M0 540Q120 470 260 525T520 520T780 510T920 498V620H0z"/>
-          <use href="#locRidge" fill="none" stroke="#ffe9a8" stroke-width="4" stroke-linecap="round" stroke-dasharray="0 24" opacity=".7"/>
-          <path fill="url(#locLawn)" d="M0 578Q230 548 460 570T920 562V832H0z"/>
-
-          <!-- warm glow behind the couple -->
-          <circle cx="460" cy="430" r="290" fill="url(#locGlow)"/>
-
-          <!-- aisle carpet and rangoli -->
-          <path fill="url(#locCarpet)" d="M385 700H535L650 832H270z"/>
-          <path fill="none" stroke="#d3b778" stroke-width="3" d="M385 700 270 832M535 700 650 832"/>
-          <g fill="none">
-            <ellipse cx="460" cy="778" rx="118" ry="24" stroke="#f0d48a" stroke-width="2" opacity=".85"/>
-            <ellipse cx="460" cy="778" rx="86" ry="17" stroke="#f4a62a" stroke-width="6" stroke-linecap="round" stroke-dasharray="0 11"/>
-            <ellipse cx="460" cy="778" rx="50" ry="10" fill="#e0536e" opacity=".75"/>
-            <ellipse cx="460" cy="778" rx="22" ry="4.5" fill="#ffd86b"/>
-          </g>
-
-          <!-- mandap platform -->
-          <ellipse cx="460" cy="694" rx="345" ry="40" fill="#2a0f22"/>
-          <ellipse cx="460" cy="674" rx="345" ry="40" fill="#5b1b2c" stroke="#d3b778" stroke-width="2"/>
-          <ellipse cx="460" cy="674" rx="300" ry="32" fill="none" stroke="#d3b778" stroke-opacity=".35"/>
-
-          <!-- sheer drapes -->
-          <g fill="#fff4e0" opacity=".16">
-            <path d="M203 238C262 320 262 420 232 500C215 560 232 610 238 656H203z"/>
-            <path d="M717 238C658 320 658 420 688 500C705 560 688 610 682 656H717z"/>
-          </g>
-
-          <!-- bride -->
-          <path fill="#b02a48" d="M392 372Q388 332 418 328Q450 332 446 372L460 524 432 440Q418 450 404 440L376 524z"/>
-          <path fill="url(#locSaree)" d="M396 408Q418 400 440 408L450 500Q472 592 498 668H336Q364 592 386 500z"/>
-          <path fill="#e8c46a" opacity=".9" d="M398 412 452 520H470L416 408z"/>
-          <path stroke="#f0d48a" stroke-width="6" d="M336 668H498"/>
-          <!-- groom -->
-          <path fill="#efe2cc" d="M468 600H544L540 668H512L506 612L500 668H472z"/>
-          <path fill="url(#locSherwani)" d="M474 410Q506 398 538 410L548 520 544 604H468L464 520z"/>
-          <path fill="#8b2238" d="M478 410Q500 432 540 412L546 470Q510 462 476 442z"/>
-          <path fill="none" stroke="#d3b778" stroke-width="3" d="M492 404 506 432 520 404"/>
-          <g fill="#d3b778"><circle cx="506" cy="474" r="3"/><circle cx="506" cy="500" r="3"/><circle cx="506" cy="526" r="3"/><circle cx="506" cy="552" r="3"/></g>
-          <!-- joined hands -->
-          <path fill="none" stroke="#b02a48" stroke-width="14" stroke-linecap="round" d="M440 416Q456 450 468 490"/>
-          <path fill="none" stroke="#d99a7a" stroke-width="10" stroke-linecap="round" d="M468 490 480 524"/>
-          <path fill="none" stroke="#f3e8da" stroke-width="15" stroke-linecap="round" d="M476 420Q478 470 482 506"/>
-          <circle cx="481" cy="528" r="9" fill="#d99a7a"/>
-          <path fill="none" stroke="#f0d48a" stroke-width="3" stroke-linecap="round" d="M462 484 472 482"/>
-          <!-- faces -->
-          <rect x="410" y="388" width="16" height="22" fill="#d99a7a"/>
-          <circle cx="418" cy="368" r="24" fill="#d99a7a"/>
-          <path fill="#2b1420" d="M394 368Q392 336 418 336Q446 336 442 368Q432 350 418 350Q404 350 394 368z"/>
-          <path fill="none" stroke="#f0d48a" stroke-width="3" stroke-linecap="round" d="M418 336V348"/>
-          <circle cx="418" cy="352" r="3.5" fill="#f0d48a"/>
-          <path fill="none" stroke="#f0d48a" stroke-width="3" d="M406 410Q418 428 430 410"/>
-          <rect x="498" y="386" width="16" height="22" fill="#c98b6b"/>
-          <circle cx="506" cy="364" r="24" fill="#c98b6b"/>
-          <ellipse cx="506" cy="338" rx="31" ry="19" fill="#e0b04a"/>
-          <path fill="none" stroke="#8d6739" stroke-width="2.5" d="M478 340Q506 322 534 340M482 350Q506 334 530 350"/>
-          <path fill="#8b2238" d="M528 330q16-8 22 6-10 2-16 8z"/>
-
-          <!-- mandap pillars, beam, canopy -->
-          <g fill="url(#locGold)">
-            <rect x="177" y="236" width="26" height="424"/><rect x="717" y="236" width="26" height="424"/>
-            <rect x="165" y="236" width="50" height="14" rx="3"/><rect x="705" y="236" width="50" height="14" rx="3"/>
-            <rect x="165" y="648" width="50" height="14" rx="3"/><rect x="705" y="648" width="50" height="14" rx="3"/>
-            <rect x="140" y="208" width="640" height="28" rx="5"/>
-          </g>
-          <path fill="url(#locCanopy)" stroke="#d3b778" stroke-width="2.5" d="M140 210Q190 118 460 98Q730 118 780 210z"/>
-          <path fill="none" stroke="#f0d48a" stroke-opacity=".4" stroke-width="2" d="M460 98Q330 130 270 208M460 98V208M460 98Q590 130 650 208"/>
-          <path stroke="#d3b778" stroke-width="6" d="M460 98V72"/>
-          <circle cx="460" cy="64" r="10" fill="#f0d48a"/>
-
-          <!-- marigold garlands -->
-          <g fill="none" stroke-linecap="round">
-            <use href="#locArcs" stroke="#f4a62a" stroke-width="14" stroke-dasharray="0 17"/>
-            <use href="#locArcs" stroke="#e8672a" stroke-width="7" stroke-dasharray="0 17" stroke-dashoffset="8"/>
-            <use href="#locPillarWrap" stroke="#f4a62a" stroke-width="13" stroke-dasharray="0 16"/>
-            <use href="#locPillarWrap" stroke="#e8672a" stroke-width="6" stroke-dasharray="0 16" stroke-dashoffset="8"/>
-            <use href="#locPillarWrap" transform="translate(540 0)" stroke="#f4a62a" stroke-width="13" stroke-dasharray="0 16"/>
-            <use href="#locPillarWrap" transform="translate(540 0)" stroke="#e8672a" stroke-width="6" stroke-dasharray="0 16" stroke-dashoffset="8"/>
-            <use href="#locBeamLights" stroke="#ffe08a" stroke-width="10" stroke-dasharray="0 22" filter="url(#locBlur)" opacity=".9"/>
-            <use href="#locBeamLights" stroke="#fff3c4" stroke-width="5" stroke-dasharray="0 22"/>
-          </g>
-
-          <!-- diyas and petals -->
-          <use href="#locDiya" x="120" y="742"/><use href="#locDiya" x="185" y="778"/><use href="#locDiya" x="255" y="810"/>
-          <use href="#locDiya" x="800" y="742"/><use href="#locDiya" x="735" y="778"/><use href="#locDiya" x="665" y="810"/>
-          <g opacity=".85">
-            <ellipse cx="320" cy="745" rx="7" ry="3.5" fill="#f4a62a"/><ellipse cx="610" cy="752" rx="7" ry="3.5" fill="#e0536e"/>
-            <ellipse cx="90" cy="800" rx="7" ry="3.5" fill="#e0536e"/><ellipse cx="840" cy="805" rx="7" ry="3.5" fill="#f4a62a"/>
-            <ellipse cx="350" cy="805" rx="6" ry="3" fill="#f4a62a"/><ellipse cx="575" cy="810" rx="6" ry="3" fill="#e0536e"/>
-            <ellipse cx="45" cy="745" rx="6" ry="3" fill="#f4a62a"/><ellipse cx="880" cy="750" rx="6" ry="3" fill="#e0536e"/>
-          </g>
-
-          <!-- gold card frame -->
-          <rect x="14" y="14" width="892" height="804" fill="none" stroke="#d3b778" stroke-opacity=".6" stroke-width="2"/>
-          <rect x="24" y="24" width="872" height="784" fill="none" stroke="#d3b778" stroke-opacity=".25"/>
-          <g fill="#d3b778">
-            <use href="#locDiamond" x="14" y="14"/><use href="#locDiamond" x="906" y="14"/>
-            <use href="#locDiamond" x="14" y="818"/><use href="#locDiamond" x="906" y="818"/>
-          </g>
-        </svg>
-      </figure>
-
-      <div class="location-card">
-        <div class="pin">⌖</div>
-        <h3 data-i18n="locationName">Shivtirth Mangal Karyalaya Va Lawns Tirthpuri</h3>
-        <p data-i18n="locationCity">Tirthpuri, Maharashtra</p>
-        <button class="map-button" type="button" id="directionsBtn">
-          <img class="maps-icon" src="https://www.gstatic.com/images/branding/product/1x/maps_48dp.png"
-               alt="" aria-hidden="true" width="24" height="24">
-          <span data-i18n="directions">Locate on map</span>
-        </button>
-        <button class="transport-button" type="button" data-i18n="transportButton" id="transportButton">NEARBY TRANSPORT</button>
-      </div>
-    </div>
-
-    <dialog class="transport-dialog" id="transportDialog" aria-labelledby="transportDialogTitle">
-      <div class="transport-dialog-header">
-        <div>
-          <p class="transport-kicker" data-i18n="transportKicker">PLAN YOUR JOURNEY</p>
-          <h2 id="transportDialogTitle" data-i18n="transportTitle">Nearby Transport</h2>
-        </div>
-        <button class="transport-close" id="transportClose" type="button"
-                aria-label="Close transport details" data-i18n-aria="transportClose">×</button>
-      </div>
-      <p class="transport-note" data-i18n="transportNote">
-        Approximate road distances from Tirthpuri; routes and journey times may vary. Please confirm current bus schedules locally.
-      </p>
-      <div class="transport-group">
-        <h3><span class="transport-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 16V6.8A2.8 2.8 0 0 1 7.8 4h8.4A2.8 2.8 0 0 1 19 6.8V16M5 11h14M5 16h14M7 16v2m10-2v2M8 20h.01M16 20h.01M5 18h14a1 1 0 0 0 1-1v-1H4v1a1 1 0 0 0 1 1Z"/></svg></span><span data-i18n="transportBus">Bus</span></h3>
-        <ul>
-          <li><strong data-i18n="transportLocalBus">Tirthpuri Local Bus Stop</strong><span data-i18n="transportLocalBusInfo">Local MSRTC buses serve Tirthpuri; confirm current timings.</span></li>
-          <li><strong data-i18n="transportAmbadBus">Ambad Bus Stand</strong><span data-i18n="transportAmbadBusInfo">About 30 km by road.</span></li>
-          <li><strong data-i18n="transportJalnaBus">Jalna Bus Stand</strong><span data-i18n="transportJalnaBusInfo">About 58 km by road.</span></li>
-        </ul>
-      </div>
-      <div class="transport-group">
-        <h3><span class="transport-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 18V5.8A2.8 2.8 0 0 1 9.8 3h4.4A2.8 2.8 0 0 1 17 5.8V18M7 8h10M7 13h10M9 18l-2 3m8-3 2 3M5 21h14M10 6h.01M14 6h.01"/></svg></span><span data-i18n="transportRail">Railway</span></h3>
-        <ul>
-          <li><strong data-i18n="transportRanjaniRail">Ranjani Railway Station</strong><span data-i18n="transportRanjaniRailInfo">About 47 km by road (around 31 km straight-line).</span></li>
-          <li><strong data-i18n="transportJalnaRail">Jalna Railway Station</strong><span data-i18n="transportJalnaRailInfo">About 58 km by road.</span></li>
-        </ul>
-      </div>
-      <div class="transport-group">
-        <h3><span class="transport-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 13 7-2 3-7a1.5 1.5 0 0 1 2.8.2l-1 6.1 5.1 2.1a1.2 1.2 0 0 1-.2 2.3l-5.8-.5-2.7 5.3-1.6-.2.5-5.6-6.1 1.3L3 17l3.2-3.1L3 13Z"/></svg></span><span data-i18n="transportAir">Airport</span></h3>
-        <ul>
-          <li><strong data-i18n="transportAirport">Chhatrapati Sambhajinagar Airport / Aurangabad Airport (IXU)</strong><span data-i18n="transportAirportInfo">About 90 km by road; allow around 2 hours.</span></li>
-        </ul>
-      </div>
-    </dialog>
-  </section>
-
-  <!-- =========================================================
-       STEP 5 — PRE-WEDDING PHOTOS
-       ========================================================= -->
-  <!-- <section class="page page-gallery" id="pageGallery" aria-hidden="true">
-    <div class="celebration-confetti" aria-hidden="true">
-      <span class="confetti-piece"></span><span class="confetti-piece"></span>
-      <span class="confetti-piece"></span><span class="confetti-piece"></span>
-      <span class="confetti-piece"></span><span class="confetti-piece"></span>
-    </div>
-    <div class="page-heart-pattern" aria-hidden="true">
-      <span>♡</span><span>♡</span><span>♥</span><span>♡</span>
-    </div>
-    <div class="language-switch">
-      <button class="language active" data-lang="en">EN</button>
-      <button class="language" data-lang="mr">मराठी</button>
-    </div>
-
-    <div class="gallery-inner">
-      <div class="section-floral" aria-hidden="true">
-        <span>❈</span><span>✿</span><span>❈</span>
-      </div>
-
-      <p class="section-kicker" data-i18n="galleryKicker">LITTLE MOMENTS, BIG LOVE</p>
-      <h2 class="section-title" data-i18n="galleryTitle">Our Pre-wedding Moments</h2>
-      <p class="gallery-copy" data-i18n="galleryCopy">A few favorite memories from our journey together.</p>
-
-      <section class="photo-carousel" id="photoCarousel"
-           aria-roledescription="carousel" aria-label="Pre-wedding photos"
-           data-i18n-aria="galleryLabel">
-        <figure class="carousel-frame" id="carouselFrame">
-          <img id="preWeddingPhoto" src="images/pre_wed/1.jpg"
-               alt="Pre-wedding moment 1" decoding="async">
+        <figure class="location-illustration" role="img"
+                aria-label="Bride and groom standing together under a marigold-decorated wedding mandap at night, with glowing diyas and a rangoli">
+          ...
         </figure>
 
-        <div class="carousel-controls">
-          <button class="carousel-arrow" id="previousPhoto" type="button" aria-label="Previous photo"
-                  data-i18n-aria="galleryPrevious">
-            <span aria-hidden="true">‹</span>
+        <div class="location-card">
+          <div class="pin">⌖</div>
+          <h3 data-i18n="locationName">Shivtirth Mangal Karyalaya Va Lawns Tirthpuri</h3>
+          <p data-i18n="locationCity">Tirthpuri, Maharashtra</p>
+          <button class="map-button" type="button" id="directionsBtn">
+            <img class="maps-icon" src="https://www.gstatic.com/images/branding/product/1x/maps_48dp.png"
+                 alt="" aria-hidden="true" width="24" height="24">
+            <span data-i18n="directions">Locate on map</span>
           </button>
-          <span class="carousel-count" id="photoCount" aria-live="polite" aria-atomic="true">1 / 16</span>
-          <button class="carousel-arrow" id="nextPhoto" type="button" aria-label="Next photo"
-                  data-i18n-aria="galleryNext">
-            <span aria-hidden="true">›</span>
-          </button>
-        </section>
-
-        <progress class="carousel-progress" id="carouselProgress" max="16" value="1"
-                  aria-label="Photo progress" data-i18n-aria="galleryProgress">1 of 16</progress>
+          <button class="transport-button" type="button" data-i18n="transportButton" id="transportButton">NEARBY TRANSPORT</button>
+        </div>
       </div>
-    </div>
-  </section> -->
 
-  <!-- =========================================================
-       STEP 6 — THANK YOU
-       ========================================================= -->
-  <section class="page page-thank-you" id="pageThankYou" aria-hidden="true">
-    <div class="celebration-confetti" aria-hidden="true">
-      <span class="confetti-piece"></span><span class="confetti-piece"></span>
-      <span class="confetti-piece"></span><span class="confetti-piece"></span>
-      <span class="confetti-piece"></span><span class="confetti-piece"></span>
-    </div>
-    <div class="page-heart-pattern" aria-hidden="true">
-      <span>♡</span><span>♡</span><span>♥</span><span>♡</span>
-    </div>
-    <div class="thank-you-pattern" aria-hidden="true">
-      <span class="pattern-cherub p1">♡</span>
-      <span class="pattern-cherub p2">❧</span>
-      <span class="pattern-cherub p3">♡</span>
-      <span class="pattern-cherub p4">❧</span>
-    </div>
+      <dialog class="transport-dialog" id="transportDialog" aria-labelledby="transportDialogTitle">
+        ...
+      </dialog>
+    </section>
 
-    <div class="language-switch thank-language">
-      <button class="language active" data-lang="en">EN</button>
-      <button class="language" data-lang="mr">मराठी</button>
-    </div>
-
-    <div class="thank-paper">
-      <div class="paper-corner corner-tl" aria-hidden="true"></div>
-      <div class="paper-corner corner-tr" aria-hidden="true"></div>
-      <div class="paper-corner corner-bl" aria-hidden="true"></div>
-      <div class="paper-corner corner-br" aria-hidden="true"></div>
-      <img class="kolam-decoration kolam-thank-you" src="images/kolam-card.png" alt="" aria-hidden="true">
-
-      <div class="thank-content">
-        <div class="thank-floral" aria-hidden="true">✿</div>
-        <p class="thank-kicker" data-i18n="thankKicker">WITH LOVE &amp; GRATITUDE</p>
-        <h2 class="thank-title" data-i18n="thankTitle">Thank You</h2>
-        <p class="thank-copy" data-i18n="thankCopy">
-          For joining us on this special day.<br>
-          Your presence is the best gift we could receive.
-        </p>
-        <p class="thank-names">Aditya <span>&amp;</span>
-          Vaishnavi</p>
-        <div class="thank-divider" aria-hidden="true"><span>✦</span><i></i><span>✦</span></div>
-        <p class="thank-date">28 DECEMBER 2026</p>
-        <p class="event-time" data-i18n="eventTime">Monday, 7:19 PM</p>
+    STEP 6 — THANK YOU
+    <section class="page page-thank-you" id="pageThankYou" aria-hidden="true">
+      <div class="thank-paper">
+        <div class="thank-content">
+          <div class="thank-floral" aria-hidden="true">✿</div>
+          <p class="thank-kicker" data-i18n="thankKicker">WITH LOVE &amp; GRATITUDE</p>
+          <h2 class="thank-title" data-i18n="thankTitle">Thank You</h2>
+          <p class="thank-copy" data-i18n="thankCopy">
+            For joining us on this special day.<br>
+            Your presence is the best gift we could receive.
+          </p>
+          <p class="thank-names">Aditya <span>&amp;</span> Vaishnavi</p>
+          <div class="thank-divider" aria-hidden="true"><span>✦</span><i></i><span>✦</span></div>
+          <p class="thank-date">28 DECEMBER 2026</p>
+          <p class="event-time" data-i18n="eventTime">Monday, 7:19 PM</p>
+        </div>
       </div>
-    </div>
-  </section>
-
-</main>
-
-<script src="js/script.js?v=3"></script>
+    </section>
+  </main>
+  <script src="js/script.js?v=3"></script>
+  -->
 </body>
 </html>
